@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>HAN YENA · 한예나 | Actress &amp; Model</title>
+  <style>
+    /*
+     * Three looks considered:
+     * 1. Top-tier Korean actor/model agency comp-card (BH / ESteem style: stark gallery white, hairline rules, editorial Bodoni Moda + Pretendard, numbered lookbook captions below photos)
+     * 2. Warm editorial magazine tear-sheet
+     * 3. Dark runway monochrome
+     * Chosen: #1 Stark Agency Comp-Card v2 — elevated with numbered lookbook captions (below images, never over faces),
+     * unified ye@yexna.kr booking contact, and direct Instagram DM inquiry CTA.
+     */
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F9F9F9;
+      --ink: #0D0D0D;
+      --muted: #666666;
+      --line: #E4E4E4;
+      --soft: #F2F2F2;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B0B0B;
+        --surface: #141414;
+        --ink: #F5F5F5;
+        --muted: #969696;
+        --line: #262626;
+        --soft: #1C1C1C;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: calc(44px + env(safe-area-inset-bottom));
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 18px;
+    }
+
+    @media (min-width: 720px) {
+      .container {
+        padding: 48px 40px;
+      }
+    }
+
+    /* Agency Top Bar */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1.5px solid var(--ink);
+      margin-bottom: 30px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .topbar-right {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    @media (min-width: 720px) {
+      .hero {
+        grid-template-columns: 370px 1fr;
+        gap: 48px;
+        align-items: start;
+      }
+    }
+
+    .main-photo {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      background: var(--soft);
+      overflow: hidden;
+    }
+
+    .main-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .info-col {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .name-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .category-label {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .name-en {
+      font-family: 'Bodoni Moda', Georgia, serif;
+      font-size: 40px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      line-height: 1.06;
+      text-transform: uppercase;
+    }
+
+    .name-ko {
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+      margin-top: 2px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .profile-table {
+      width: 100%;
+      border-top: 1px solid var(--ink);
+    }
+
+    .profile-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    .p-key {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .p-val {
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      background: var(--ink);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 16px;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .btn-primary:active, .btn-outline:active {
+      opacity: 0.78;
+    }
+
+    /* Sections */
+    .section {
+      padding: 36px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    /* Lookbook Gallery — 2:3 full portrait, caption strictly BELOW photo */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px 12px;
+    }
+
+    @media (min-width: 720px) {
+      .gallery {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px 18px;
+      }
+    }
+
+    .look-item {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .photo-card {
+      aspect-ratio: 2 / 3;
+      background: var(--soft);
+      overflow: hidden;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .look-cap {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Filmography & Credits */
+    .career-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    @media (min-width: 720px) {
+      .career-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 36px 48px;
+      }
+    }
+
+    .career-group h3 {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .career-group ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .career-group li {
+      display: flex;
+      gap: 10px;
+    }
+
+    .career-group li::before {
+      content: "—";
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    /* Booking Box */
+    .booking-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 24px 20px;
+      display: grid;
+      gap: 18px;
+    }
+
+    @media (min-width: 720px) {
+      .booking-box {
+        padding: 28px 32px;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+      }
+    }
+
+    .booking-title {
+      font-family: 'Bodoni Moda', Georgia, serif;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .booking-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .booking-desc strong {
+      color: var(--ink);
+    }
+
+    .booking-meta {
+      margin-top: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.8;
+    }
+
+    .booking-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <span>HAN YENA · ACTRESS &amp; MODEL</span>
+      <span class="topbar-right">SEOUL · KOREA</span>
+    </header>
+
+    <section class="hero">
+      <div class="main-photo">
+        <img src="cut-hero.png" alt="HAN YENA" />
+      </div>
+
+      <div class="info-col">
+        <div class="name-block">
+          <span class="category-label">Actress · Commercial &amp; Editorial Model</span>
+          <h1 class="name-en">Han Yena</h1>
+          <p class="name-ko">한예나 · 韓藝娜 · ハン イェ ナ</p>
+        </div>
+
+        <div>
+          <h2 class="section-label">Physical &amp; Profile</h2>
+          <div class="profile-table">
+            <div class="profile-row">
+              <span class="p-key">Height / Weight</span>
+              <span class="p-val">167 cm · 47 kg</span>
+            </div>
+            <div class="profile-row">
+              <span class="p-key">3-Size</span>
+              <span class="p-val">33 - 23 - 36 inch</span>
+            </div>
+            <div class="profile-row">
+              <span class="p-key">Apparel / Shoes</span>
+              <span class="p-val">Top 44–55 · Bottom 26 · 230–240 mm</span>
+            </div>
+            <div class="profile-row">
+              <span class="p-key">Specialties</span>
+              <span class="p-val">내추럴 액팅 · 뷰티 클로즈업 · 보컬 · 댄스</span>
+            </div>
+            <div class="profile-row">
+              <span class="p-key">Agency</span>
+              <span class="p-val">개인 프리랜서 (소속사 無)</span>
+            </div>
+            <div class="profile-row">
+              <span class="p-key">Location</span>
+              <span class="p-val">서울 · 인천 · 경기</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn-primary" href="https://www.instagram.com/hanyena_official/" target="_blank">DM 섭외 문의 (@hanyena_official) ↗</a>
+          <a class="btn-outline" href="https://docs.google.com/presentation/d/1G4brWH3xYhqgLbJYiwJDogFxQOkrJRFeErFDmxRPna0/edit?usp=sharing" target="_blank">PPT ARCHIVE ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-label">Portfolio &amp; Editorial</h2>
+      <div class="gallery">
+        <div class="look-item">
+          <div class="photo-card"><img src="cut-editorial.png" alt="01 Beauty Editorial" /></div>
+          <span class="look-cap">01 · Beauty Editorial</span>
+        </div>
+        <div class="look-item">
+          <div class="photo-card"><img src="cut-magazine.jpg" alt="02 GRAPHY Magazine Cover" /></div>
+          <span class="look-cap">02 · GRAPHY Nov 2020 Cover</span>
+        </div>
+        <div class="look-item">
+          <div class="photo-card"><img src="cut-hero.png" alt="03 Studio Portrait" /></div>
+          <span class="look-cap">03 · Studio Portrait</span>
+        </div>
+        <div class="look-item">
+          <div class="photo-card"><img src="cut-black1.jpg" alt="04 Profile Cut A" /></div>
+          <span class="look-cap">04 · Profile Cut A</span>
+        </div>
+        <div class="look-item">
+          <div class="photo-card"><img src="cut-black2.jpg" alt="05 Profile Cut B" /></div>
+          <span class="look-cap">05 · Profile Cut B</span>
+        </div>
+        <div class="look-item">
+          <div class="photo-card"><img src="cut-black3.jpg" alt="06 Profile Cut C" /></div>
+          <span class="look-cap">06 · Profile Cut C</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-label">Selected Works &amp; Filmography</h2>
+      <div class="career-grid">
+        <div class="career-group">
+          <h3>Film &amp; Magazine</h3>
+          <ul>
+            <li>단편영화 〈결국은 안해봄〉 여자친구 역 출연</li>
+            <li>그라피매거진 (GRAPHY) 2020년 11월호 메인 모델</li>
+          </ul>
+        </div>
+
+        <div class="career-group">
+          <h3>Broadcast &amp; Web Contents</h3>
+          <ul>
+            <li>팔로잉미 공감 토크쇼 · 말의 비밀 · 오늘은 너다</li>
+            <li>폭스베어 K-POP · 파인스튜디오 코덕하이</li>
+            <li>롯데닷컴 뷰티넘버원</li>
+          </ul>
+        </div>
+
+        <div class="career-group">
+          <h3>Commercial &amp; Viral Film</h3>
+          <ul>
+            <li>파파레서피 립스틱 · 강남언니 앱 · 에이프릴스킨 모델링 팩</li>
+            <li>필로소피 바디클렌저 · 에잇이펙트 쿠션 · 루트부스터 샴푸</li>
+            <li>미쉐프 과일워터 · 쓰리케어 퐁당젤리 · 글램 외 다수</li>
+          </ul>
+        </div>
+
+        <div class="career-group">
+          <h3>Jewelry · Nail · Shoes Modeling</h3>
+          <ul>
+            <li>엘리골드 주얼리 핸드모델</li>
+            <li>오호라 · 데싱디바 네일스티커 핸드모델</li>
+            <li>튜페이스 착화 메인 모델 외 다수</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-bottom:none;padding-bottom:0;">
+      <div class="booking-box">
+        <div>
+          <h2 class="booking-title">Booking &amp; Casting</h2>
+          <p class="booking-desc">
+            소속사 없는 개인 프리랜서로 활동 중이며, 지원한 배역 외의 포지션도 편하게 제안 주세요.<br />
+            촬영 중 통화가 어려우니 <strong>문의하기 버튼(인스타 DM) 또는 문자·이메일</strong>로 연락 부탁드립니다.
+          </p>
+          <div class="booking-meta">
+            E-mail : ye@yexna.kr<br />
+            Phone : 010-5944-8407 · Instagram : @hanyena_official
+          </div>
+        </div>
+        <div class="booking-actions">
+          <a class="btn-primary" href="https://www.instagram.com/hanyena_official/" target="_blank">📩 DM으로 바로 문의하기 ↗</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
